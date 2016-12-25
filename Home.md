@@ -17,7 +17,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 
 ## Contents
 
-* Get Started
+* [Get Started][:home:]
   * [Requirements][:reqs:]
   * [Installation][:install:]
     * [Creating a project][:create:]
@@ -46,6 +46,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:branch:]:  https://github.com/phalcon/forum/branches
 [:tags:]:    https://github.com/phalcon/forum/tags
 
+[:home:]:    https://github.com/phalcon/forum/wiki
 [:cron:]:    https://github.com/phalcon/forum/wiki/Cron-Jobs
 [:reqs:]:    https://github.com/phalcon/forum/wiki/Requirements
 [:install:]: https://github.com/phalcon/forum/wiki/Installation
