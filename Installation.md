@@ -6,10 +6,16 @@ Install [Composer][:composer:] into a common location or in your project:
 $ curl -s http://getcomposer.org/installer | php
 ```
 
+If that does not work, try this instead:
+
+```sh
+$ php -r "readfile('https://getcomposer.org/installer');" | php
+```
+
 Then create a project as follows:
 
 ```sh
-$ composer create-project phalcon/forum
+$ php composer.phar create-project phalcon/forum
 ```
 
 ## Creating a database
