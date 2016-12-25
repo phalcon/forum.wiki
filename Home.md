@@ -19,12 +19,12 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 
 * Get Started
   * [Requirements][:reqs:]
-  * Installation
-    * Creating a project
-    * Creating a database
-    * Setting up environment variables
-    * Initial test data
-    * Directory permissions
+  * [Installation][:install:]
+    * [Creating a project][:create:]
+    * [Creating a database][:db:]
+    * [Setting up environment variables][:vars:]
+    * [Initial test data][:fake:]
+    * [Directory permissions][:perms:]
   * Updating
     * Schema Changes
   * Setting up the project
@@ -35,10 +35,16 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 * Contributing
 * License
 
-[:pforum:]: https://forum.phalconphp.com/
-[:zforum:]: https://forum.zephir-lang.com/
-[:branch:]: https://github.com/phalcon/forum/branches
-[:tags:]: https://github.com/phalcon/forum/tags
+[:pforum:]:  https://forum.phalconphp.com/
+[:zforum:]:  https://forum.zephir-lang.com/
+[:branch:]:  https://github.com/phalcon/forum/branches
+[:tags:]:    https://github.com/phalcon/forum/tags
 
-[:cron:]: https://github.com/phalcon/forum/wiki/Cron-Jobs
-[:reqs:]: https://github.com/phalcon/forum/wiki/Requirements
+[:cron:]:    https://github.com/phalcon/forum/wiki/Cron-Jobs
+[:reqs:]:    https://github.com/phalcon/forum/wiki/Requirements
+[:install:]: https://github.com/phalcon/forum/wiki/Installation
+[:create:]:  https://github.com/phalcon/forum/wiki/Installation#creating-a-project
+[:db:]:      https://github.com/phalcon/forum/wiki/Installation#creating-a-database
+[:vars:]:    https://github.com/phalcon/forum/wiki/Installation#setting-up-environment-variables
+[:fake:]:    https://github.com/phalcon/forum/wiki/Installation#initial-test-data
+[:perms:]:   https://github.com/phalcon/forum/wiki/Installation#directory-permissions
