@@ -1,0 +1,48 @@
+## Creating a project
+
+Install [Composer][:composer:] into a common location or in your project:
+
+```sh
+$ curl -s http://getcomposer.org/installer | php
+```
+
+Then create a project as follows:
+
+```sh
+$ composer create-project phalcon/forum
+```
+
+## Creating a database
+
+Then you'll need to create a database and initialize a schema. In the example below we use `phosphorum` as database name.
+
+```sh
+$ echo 'CREATE DATABASE forum CHARSET=utf8 COLLATE=utf8_unicode_ci' | mysql -u root
+$ cat schemas/forum.sql | mysql -u root phosphorum
+```
+
+## Setting up environment variables
+
+Phosphorum uses `.env` file to getting environment variables. Open the `.env` file and configure project credentials.
+
+## Initial test data
+
+You can create fake entries on an empty Phosphorum installation by running:
+
+```sh
+$ /usr/bin/php /var/www/forum/forum seeder:populate
+```
+
+**Note:** This example use the following environment:
+
+* Full path to the PHP: `/usr/bin/php`
+* Full path to the Forum: `/var/www/forum`
+* CLI runner: `forum`
+
+## Directory permissions
+
+After installing Phosphorum, you may need to configure some permissions.
+Directories within the `app/cache` and the `app/logs` directory should be writable by your web server or
+**Phosphorum may not run**.
+
+[:composer:]: https://getcomposer.org/
