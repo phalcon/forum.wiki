@@ -3,7 +3,7 @@
 Install [Composer][:composer:] into a common location or in your project:
 
 ```sh
-$ curl -s http://getcomposer.org/installer | php
+$ curl -sS https://getcomposer.org/installer | php
 ```
 
 If that does not work, try this instead:
