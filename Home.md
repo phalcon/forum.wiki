@@ -23,9 +23,10 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * Creating a project
     * Creating a database
     * Setting up environment variables
-    * Schema Changes
     * Initial Test Data
     * Directory Permissions
+  * Updating
+    * Schema Changes
   * Setting up the project
     * OAuth
     * Starting the Beanstalkd client
