@@ -27,6 +27,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * [Directory permissions][:perms:]
   * [Updating][:update:]
     * [Schema Changes][:schema:]
+    * [Using Composer][:upd-csr:]
   * [Setting up the project][:setting:]:
     * [OAuth][:oauth:]
     * [Starting the Beanstalkd client][:queue:]
@@ -69,3 +70,4 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:support:]: https://github.com/phalcon/forum/wiki/Contributing#getting-support
 [:nfr:]:     https://github.com/phalcon/forum/wiki/Contributing#requesting-features
 [:license:]: https://github.com/phalcon/forum/wiki/License
+[:upd-csr:]: https://github.com/phalcon/forum/wiki/Updating#using-composer
