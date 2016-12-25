@@ -15,11 +15,6 @@ The master branch will always contain the latest stable version. If you wish
 to check older versions or newer ones currently under development, please
 switch to the relevant [branch][:branch:]/[tag][:tags:].
 
-[:pforum:]: https://forum.phalconphp.com/
-[:zforum:]: https://forum.zephir-lang.com/
-[:branch:]: https://github.com/phalcon/forum/branches
-[:tags:]: https://github.com/phalcon/forum/tags
-
 ## Contents
 
 * Get Started
@@ -34,7 +29,14 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
   * Setting up the project
     * OAuth
     * Starting the Beanstalkd client
-    * Cron Jobs
+    * [Cron Jobs][:cron:]
 * Tests
 * Contributing
 * License
+
+[:pforum:]: https://forum.phalconphp.com/
+[:zforum:]: https://forum.zephir-lang.com/
+[:branch:]: https://github.com/phalcon/forum/branches
+[:tags:]: https://github.com/phalcon/forum/tags
+
+[:cron:]: https://github.com/phalcon/forum/wiki/Cron-Jobs
