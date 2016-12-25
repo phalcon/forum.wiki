@@ -22,7 +22,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
   * Installation
     * Creating a project
     * Creating a database
-    * Set up the project
+    * Setting up environment variables
     * Schema Changes
     * Initial Test Data
     * Directory Permissions
