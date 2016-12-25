@@ -25,15 +25,21 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * [Setting up environment variables][:vars:]
     * [Initial test data][:fake:]
     * [Directory permissions][:perms:]
-  * Updating
-    * Schema Changes
-  * Setting up the project
-    * OAuth
-    * Starting the Beanstalkd client
+  * [Updating][:update:]
+    * [Schema Changes][:schema:]
+  * [Setting up the project][:setting:]:
+    * [OAuth][:oauth:]
+    * [Starting the Beanstalkd client][:queue:]
     * [Cron Jobs][:cron:]
-* Tests
-* Contributing
-* License
+* [Tests][:tests:]
+* [Contributing Phosphorum][:contrib:]
+    * [Contributions][:how-con:]
+    * [Questions & Support][:forum:]
+    * [Bug Report Checklist][:bugs:]
+    * [Pull Request Checklist][:prs:]
+    * [Getting Support][:support:]
+    * [Requesting Features][:nfr:]
+* [License][:license:]
 
 [:pforum:]:  https://forum.phalconphp.com/
 [:zforum:]:  https://forum.zephir-lang.com/
@@ -48,3 +54,17 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:vars:]:    https://github.com/phalcon/forum/wiki/Installation#setting-up-environment-variables
 [:fake:]:    https://github.com/phalcon/forum/wiki/Installation#initial-test-data
 [:perms:]:   https://github.com/phalcon/forum/wiki/Installation#directory-permissions
+[:update:]:  https://github.com/phalcon/forum/wiki/Updating
+[:schema:]:  https://github.com/phalcon/forum/wiki/Updating#schema-changes
+[:setting:]: https://github.com/phalcon/forum/wiki/Setting-up
+[:oauth:]:   https://github.com/phalcon/forum/wiki/Setting-up#oauth
+[:queue:]:   https://github.com/phalcon/forum/wiki/Setting-up#starting-the-beanstalkd-client
+[:tests:]:   https://github.com/phalcon/forum/wiki/Tests
+[:contrib:]: https://github.com/phalcon/forum/wiki/Contributing
+[:how-con:]: https://github.com/phalcon/forum/wiki/Contributing#contributions
+[:forum:]:   https://github.com/phalcon/forum/wiki/Contributing#questions--support
+[:bugs:]:    https://github.com/phalcon/forum/wiki/Contributing#bug-report-checklist
+[:prs:]:     https://github.com/phalcon/forum/wiki/Contributing#pull-request-checklist
+[:support:]: https://github.com/phalcon/forum/wiki/Contributing#getting-support
+[:nfr:]:     https://github.com/phalcon/forum/wiki/Contributing#requesting-features
+[:license:]: https://github.com/phalcon/forum/wiki/License
