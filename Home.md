@@ -24,7 +24,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * Creating a database
     * Setting up environment variables
     * Initial test data
-    * Directory Permissions
+    * Directory permissions
   * Updating
     * Schema Changes
   * Setting up the project
