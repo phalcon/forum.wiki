@@ -5,7 +5,7 @@ All of the examples below use the following environment:
 * Full path to the PHP: `/usr/bin/php`
 * Full path to the Forum: `/var/www/forum`
 * Full path to the application logs: `/var/www/forum/app/logs`
-* CLI runner `forum`
+* CLI runner: `forum`
 
 ## Cron Jobs
 
