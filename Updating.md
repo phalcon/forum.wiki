@@ -5,7 +5,7 @@ Changes to the database that you need to make if your Phosphorum version is...
 * Older than 2.0.0: `schemas/upgrade-to-2.0.0.sql`
 * Older than 2.0.1: `schemas/upgrade-to-2.0.1.sql`
 
-## Updating by using git
+## Using Composer
 
 We commit Phosphorum's `composer.lock` (along with `composer.json`) into version control.
 Having it in the repository assures you that each developer is using the same versions.
