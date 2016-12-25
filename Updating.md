@@ -13,12 +13,14 @@ This means also that the deployment system always will install the expected vers
 This is why after you [pulled latest changes][:pull:] from the git repository you have to run:
 
 ```
+# The Right Way
 $ composer install
 ```
 
 instead of
 
 ```
+# The Wrong Way
 $ composer update
 ```
 
