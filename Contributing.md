@@ -1,5 +1,3 @@
-# Contributing Phosphorum
-
 Phosphorum is an open source project and a volunteer effort. Phosphorum welcomes contribution from everyone.
 
 ## Contributions
