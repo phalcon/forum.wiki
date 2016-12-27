@@ -5,12 +5,12 @@ To run this application on your machine, you need at least:
 * Internationalization ([intl][:ext-intl:]) extension
 * Mbstring ([mbstring][:ext-mbs:]) extension
 * [Composer][:composer:]
-* PHP >= 5.5
+* PHP >= 5.6
 * [Apache][:httpd:] Web Server with [mod_rewrite][:rewrite:] enabled or [Nginx][:nginx:] Web Server
 * Latest stable [Phalcon Framework release][:phalcon:] extension enabled
 * [Beanstalkd][:beanstalkd:] server
 
-**Note:**: Support for PHP 5.5 is provided on a best-effort basis. We recommend use PHP >= 5.6.
+**Note:**: Support for PHP 5.6 is provided on a best-effort basis. We recommend use PHP >= 7.0.
 
 [:ext-curl:]: http://php.net/manual/en/book.curl.php
 [:ext-ssl:]: http://php.net/manual/en/book.openssl.php
