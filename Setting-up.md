@@ -10,34 +10,40 @@ to be set up in the configuration (`app/config/config.php`).
 A PHP client to deliver e-mails must be enabled in background:
 
 ```sh
-$ php scripts/send-notifications-consumer.php &
+$ php forum notifications:queue &
 ```
 
 You can serve it with [Supervisor][:superv:] by using following config:
 
 ```ini
 ; ------------------------------------------------------- ;
-; /etc/supervisor/conf.d/send-notifications-consumer.conf ;
+; /etc/supervisor/conf.d/notifications-queue.conf         ;
 ;                                                         ;
 ; This is an example.                                     ;
 ; Please update the config according to your environment  ;
 ; ------------------------------------------------------- ;
 [group:forum]
-programs = notifications_consumer
+programs = queue
 priority = 35
 
-[program:notifications_consumer]
-command = /usr/bin/php send-notifications-consumer.php
-directory = /var/www/forum/scripts/
+[program:queue]
+command = /usr/bin/php forum notifications:queue
+directory = /var/www/forum
 process_name = %(program_name)s
 startsecs = 0
 autostart = true
 autorestart = true
 user = www-data
-stderr_logfile = /var/www/forum/app/logs/notification_consumer.err.log
+stderr_logfile = /var/www/forum/app/logs/notification_queue.err.log
 stdout_logfile_maxbytes = 0
-stdout_logfile = /var/www/forum/app/logs/notification_consumer.out.log
+stdout_logfile = /var/www/forum/app/logs/notification_queue.out.log
 stderr_logfile_maxbytes = 0
 ```
+
+**Note:** This example use the following environment:
+
++ Full path to the project php: `/usr/bin/php`
++ Full path to the project: `/var/www/forum`
++ Full path to the project logs: `/var/www/forum/app/logs`
 
 [:superv:]: http://supervisord.org/
