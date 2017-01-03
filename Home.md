@@ -32,8 +32,9 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * [OAuth][:oauth:]
     * [Starting the Beanstalkd client][:queue:]
     * [Cron Jobs][:cron:]
-        * [`sitemap.xml` generator][:cron-sitemap:]
-        * [`robots.txt` generator][:cron-robots:]
+        - [`sitemap.xml` generator][:cron-sitemap:]
+        - [`robots.txt` generator][:cron-robots:]
+        - [Sending notifications to subscribers][:cron-mail:]
 * [Tests][:tests:]
 * [Contributing Phosphorum][:contrib:]
     * [Contributions][:how-con:]
@@ -76,3 +77,4 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 
 [:cron-sitemap:]: https://github.com/phalcon/forum/wiki/Cron-Jobs#sitemap-generator
 [:cron-robots:]:  https://github.com/phalcon/forum/wiki/Cron-Jobs#robotstxt-generator
+[:cron-mail:]:    https://github.com/phalcon/forum/wiki/Cron-Jobs#sending-notifications-to-subscribers
