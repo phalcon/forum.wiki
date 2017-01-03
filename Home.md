@@ -32,6 +32,8 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * [OAuth][:oauth:]
     * [Starting the Beanstalkd client][:queue:]
     * [Cron Jobs][:cron:]
+        * [`sitemap.xml` generator][:cron-sitemap:]
+        * [`robots.txt` generator][:cron-robots:]
 * [Tests][:tests:]
 * [Contributing Phosphorum][:contrib:]
     * [Contributions][:how-con:]
@@ -71,3 +73,6 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:nfr:]:     https://github.com/phalcon/forum/wiki/Contributing#requesting-features
 [:license:]: https://github.com/phalcon/forum/wiki/License
 [:upd-csr:]: https://github.com/phalcon/forum/wiki/Updating#using-composer
+
+[:cron-sitemap:]: https://github.com/phalcon/forum/wiki/Cron-Jobs#sitemap-generator
+[:cron-robots:]:  https://github.com/phalcon/forum/wiki/Cron-Jobs#robotstxt-generator
