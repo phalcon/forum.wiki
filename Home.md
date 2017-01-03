@@ -28,7 +28,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
   * [Updating][:update:]
     * [Schema Changes][:schema:]
     * [Using Composer][:upd-csr:]
-  * [Setting up the project][:setting:]:
+  * [Setting up the project][:setting:]
     * [OAuth][:oauth:]
     * [Starting the Beanstalkd client][:queue:]
     * [Cron Jobs][:cron:]
