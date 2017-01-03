@@ -10,14 +10,14 @@ All of the examples below use the following environment:
 
 Since the 3.2.0 version you can to use following Cron Jobs:
 
-### Sitemap generator
+### The `sitemap.xml` generator
 
 ```sh
 # Sitemap generator to be scheduled for every hour 
 1 * * * * [PHP] [FULL_PATH]/forum sitemap:generate >>[LOGS_PATH]/sitemap.log 2>&1
 ```
 
-### robots.txt generator
+### The `robots.txt` generator
 
 ```sh
 # robots.txt generator to be scheduled for every month
