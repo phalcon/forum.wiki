@@ -23,3 +23,10 @@ Since the 3.2.0 version you can to use following Cron Jobs:
 # robots.txt generator to be scheduled for every month
 * * 1 * * [PHP] [FULL_PATH]/forum robots:generate >>[LOGS_PATH]/robots.log 2>&1
 ```
+
+### Sending notifications to subscribers
+
+```sh
+# Notifications will be sent every 5 minutes (if any)
+*/5 * * * * [PHP] [FULL_PATH]/forum notifications:send >>[LOGS_PATH]/notifications.log 2>&1
+```
