@@ -10,8 +10,9 @@ It is used by:
 * [Zephir Language Forum][:zforum:]
 
 ## NOTE
+***
 
-The master branch will always contain the latest stable version. If you wish
+**NOTE:** The master branch will always contain the latest stable version. If you wish
 to check older versions or newer ones currently under development, please
 switch to the relevant [branch][:branch:]/[tag][:tags:].
 
