@@ -9,7 +9,6 @@ It is used by:
 * [Phalcon Framework Forum][:pforum:]
 * [Zephir Language Forum][:zforum:]
 
-## NOTE
 ***
 
 **NOTE:** The master branch will always contain the latest stable version. If you wish
