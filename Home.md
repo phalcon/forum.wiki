@@ -35,6 +35,8 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
         - [The `sitemap.xml` generator][:cron-sitemap:]
         - [The `robots.txt` generator][:cron-robots:]
         - [Sending notifications to subscribers][:cron-mail:]
+* [Concepts][:concepts:]
+    * [Mail Templates][:tpls:]
 * [Tests][:tests:]
 * [Contributing Phosphorum][:contrib:]
     * [Contributions][:how-con:]
@@ -64,6 +66,8 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:setting:]: https://github.com/phalcon/forum/wiki/Setting-up
 [:oauth:]:   https://github.com/phalcon/forum/wiki/Setting-up#oauth
 [:queue:]:   https://github.com/phalcon/forum/wiki/Setting-up#starting-the-beanstalkd-client
+[:concepts:]:https://github.com/phalcon/forum/wiki/Concepts
+[:tpls:]:    https://github.com/phalcon/forum/wiki/Concepts#mail-templates
 [:tests:]:   https://github.com/phalcon/forum/wiki/Tests
 [:contrib:]: https://github.com/phalcon/forum/wiki/Contributing
 [:how-con:]: https://github.com/phalcon/forum/wiki/Contributing#contributions
