@@ -23,7 +23,7 @@ $ php composer.phar create-project phalcon/forum
 Then you'll need to create a database and initialize a schema. In the example below we use `phosphorum` as database name.
 
 ```sh
-$ echo 'CREATE DATABASE forum CHARSET=utf8 COLLATE=utf8_unicode_ci' | mysql -u root
+$ echo 'CREATE DATABASE phosphorum CHARSET=utf8 COLLATE=utf8_unicode_ci' | mysql -u root
 $ cat schemas/forum.sql | mysql -u root phosphorum
 ```
 
