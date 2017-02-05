@@ -8,10 +8,10 @@ Changes to the database that you need to make if your Phosphorum version is...
 
 ## Using Composer
 
-We commit Phosphorum's `composer.lock` (along with `composer.json`) into GitHub repository.
-Having it in the repository assures you that each developer is using the same versions.
-This means also that the deployment system always will install the expected versions of dependencies.
-This is why after you [pulled latest changes][:pull:] from the git repository you have to run:
+Phosphorum's `composer.lock` file (along with `composer.json`) are committed to the GitHub repository.
+Having it in the repository ensures that each developer is using the same versions as the rest. Therefore, the development environment, for each developer, will always install the correct dependencies and versions of.
+
+After you [pulled latest changes][:pull:] from the git repository you will have to run:
 
 ```sh
 # The Right Way
@@ -25,7 +25,7 @@ instead of
 $ composer update
 ```
 
-The complete command format is suitable for deployment in production:
+The following command needs to be executed for production environments:
 
 ```sh
 $ composer install --prefer-dist --no-interaction --no-suggest -o --no-dev
