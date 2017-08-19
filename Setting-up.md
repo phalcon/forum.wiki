@@ -1,7 +1,6 @@
 ## OAuth
 
-Phosphorum uses [Github as authentication system][:oauth:], you need a `Client ID` and a `Secret ID`
-to be set up in the configuration (`app/config/config.php`).
+Phosphorum uses [Github as authentication system][:oauth:], you need a `Client ID`, a `Secret ID` and a `Redirect Uri` to be set up in the configuration (`.env`).
 
 [:oauth:]: https://developer.github.com/v3/oauth/
 
