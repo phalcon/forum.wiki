@@ -30,3 +30,10 @@ Since the 3.2.0 version you can to use following Cron Jobs:
 # Notifications will be sent every 5 minutes (if any)
 */5 * * * * [PHP] [FULL_PATH]/forum notifications:send >>[LOGS_PATH]/notifications.log 2>&1
 ```
+
+### Index all existing posts in the Forum to elastic search
+
+```sh
+# Perform this task each four hours
+0 4 * * * [PHP] [FULL_PATH]/forum searchengine:index >>[LOGS_PATH]/searchengine.log 2>&1
+```
