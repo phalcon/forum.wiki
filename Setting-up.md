@@ -41,9 +41,9 @@ stderr_capture_maxbytes=1MB
 
 **Note:** This example use the following environment:
 
-+ Full path to the project php: `/usr/bin/php`
++ Full path to the php: `/usr/bin/php`
 + Full path to the project: `/var/www/forum`
-+ Full path to the project logs: `/var/www/forum/app/logs`
++ Full path to the logs: `/var/www/forum/app/logs`
 
 ## Starting the Beanstalkd client
 
@@ -88,8 +88,8 @@ stderr_capture_maxbytes=1MB
 
 **Note:** This example use the following environment:
 
-+ Full path to the project php: `/usr/bin/php`
++ Full path to the php: `/usr/bin/php`
 + Full path to the project: `/var/www/forum`
-+ Full path to the project logs: `/var/www/forum/app/logs`
++ Full path to the logs: `/var/www/forum/app/logs`
 
 [:superv:]: http://supervisord.org/
