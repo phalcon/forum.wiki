@@ -35,6 +35,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
         - [The `sitemap.xml` generator][:cron-sitemap:]
         - [The `robots.txt` generator][:cron-robots:]
         - [Sending notifications to subscribers][:cron-mail:]
+        - [Index all existing posts in the Forum to elastic search][:cron-indexer:]
 * [Concepts][:concepts:]
     * [Mail Templates][:tpls:]
 * [Tests][:tests:]
@@ -82,3 +83,4 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:cron-sitemap:]: https://github.com/phalcon/forum/wiki/Cron-Jobs#sitemap-generator
 [:cron-robots:]:  https://github.com/phalcon/forum/wiki/Cron-Jobs#robotstxt-generator
 [:cron-mail:]:    https://github.com/phalcon/forum/wiki/Cron-Jobs#sending-notifications-to-subscribers
+[:cron-indexer:]: https://github.com/phalcon/forum/wiki/Cron-Jobs#index-all-existing-posts-in-the-forum-to-elastic-search
