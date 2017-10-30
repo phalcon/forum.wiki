@@ -30,6 +30,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
     * [Using Composer][:upd-csr:]
   * [Setting up the project][:setting:]
     * [OAuth][:oauth:]
+    * [Starting the Discord WebHook task][:discord:]
     * [Starting the Beanstalkd client][:queue:]
     * [Cron Jobs][:cron:]
         - [The `sitemap.xml` generator][:cron-sitemap:]
@@ -66,6 +67,7 @@ switch to the relevant [branch][:branch:]/[tag][:tags:].
 [:schema:]:  https://github.com/phalcon/forum/wiki/Updating#schema-changes
 [:setting:]: https://github.com/phalcon/forum/wiki/Setting-up
 [:oauth:]:   https://github.com/phalcon/forum/wiki/Setting-up#oauth
+[:discord:]: https://github.com/phalcon/forum/wiki/Setting-up#starting-the-discord-webhook-task
 [:queue:]:   https://github.com/phalcon/forum/wiki/Setting-up#starting-the-beanstalkd-client
 [:concepts:]:https://github.com/phalcon/forum/wiki/Concepts
 [:tpls:]:    https://github.com/phalcon/forum/wiki/Concepts#mail-templates
