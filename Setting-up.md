@@ -6,7 +6,7 @@ Phosphorum uses [Github as authentication system][:oauth:], you need a `Client I
 
 ## Starting the Discord WebHook task
 
-You can launch it with [Supervisor][:superv:] by using following config:
+You can launch Discord task by using [Supervisor][:superv:] and config as follows:
 
 ```ini
 ; ------------------------------------------------------- ;
@@ -53,7 +53,7 @@ A PHP client to deliver e-mails must be enabled in background:
 $ php forum notifications:queue &
 ```
 
-You can launch it with [Supervisor][:superv:] by using following config:
+You can launch Beanstalkd client by using [Supervisor][:superv:] and config as follows:
 
 ```ini
 ; ------------------------------------------------------- ;
