@@ -6,6 +6,10 @@ Phosphorum uses [Github as authentication system][:oauth:], you need a `Client I
 
 ## Starting the Discord WebHook task
 
+A Discord task can be enabled in background:
+
+$ php forum discord:send &
+
 You can launch Discord task by using [Supervisor][:superv:] and config as follows:
 
 ```ini
