@@ -39,12 +39,6 @@ stderr_logfile_backups=10
 stderr_capture_maxbytes=1MB
 ```
 
-**Note:** This example use the following environment:
-
-+ Full path to the php: `/usr/bin/php`
-+ Full path to the project: `/var/www/forum`
-+ Full path to the logs: `/var/www/forum/app/logs`
-
 ## Starting the Beanstalkd client
 
 A PHP client to deliver e-mails must be enabled in background:
@@ -85,11 +79,5 @@ stderr_logfile_maxbytes=1MB
 stderr_logfile_backups=10
 stderr_capture_maxbytes=1MB
 ```
-
-**Note:** This example use the following environment:
-
-+ Full path to the php: `/usr/bin/php`
-+ Full path to the project: `/var/www/forum`
-+ Full path to the logs: `/var/www/forum/app/logs`
 
 [:superv:]: http://supervisord.org/
