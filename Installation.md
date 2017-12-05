@@ -52,8 +52,8 @@ Directories within the `storage/cache` and the `storage/logs` with `storage/pids
 **Phosphorum may not run**. For example:
 
 ```sh
-# Change permission to all files inside storage/cache and storage/logs directories
-# except `.gitignore'.
+# Change permission to all files inside storage/cache and storage/logs, storage/pids
+# directories except `.gitignore'.
 #
 # Note: You'll need to replace www-data by proper web-server user
 
