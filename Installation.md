@@ -47,12 +47,12 @@ $ /usr/bin/php /var/www/forum/forum seeder:populate
 
 ## Directory permissions
 
-After installing Phosphorum, you may need to configure some permissions.
-Directories within the `storage/cache` and the `storage/logs` with `storage/pids` directory should be writable by your web server or
-**Phosphorum may not run**. For example:
+Directories within the `storage` directory should be writable by your web server or **Phosphorum may not run**. Most folders should be `chmod 755` and files `chmod 644`.
+
+You can use these commands on Linux/BSD based OS to set permissions:
 
 ```sh
-# Change permission to all files inside storage/cache and storage/logs, storage/pids
+# Change permission to all files inside storage/cache, storage/logs and storage/pids
 # directories except `.gitignore'.
 #
 # Note: You'll need to replace www-data by proper web-server user
