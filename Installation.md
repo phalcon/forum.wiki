@@ -47,19 +47,21 @@ $ /usr/bin/php /var/www/forum/forum seeder:populate
 
 ## Directory permissions
 
-Directories within the `storage` directory should be writable by your web server or **Phosphorum may not run**. Most folders should be `chmod 755` and files `chmod 644`.
+Directories within the `storage` directory as well as `public/assets` directory should be writable by your web server or **Phosphorum may not run**. Most folders should be `chmod 755` and files `chmod 644`.
 
 You can use these commands on Linux/BSD based OS to set permissions:
 
-```sh
-# Change permission to all files inside storage/cache, storage/logs and storage/pids
-# directories except `.gitignore'.
-#
+```bash
 # Note: You'll need to replace www-data by proper web-server user
 
+# Change owner for all files inside storage/cache directories except `.gitignore' to www-data
 find $(pwd)/storage/cache ! -name .gitignore -exec sudo chown www-data:"$USER" {} \;
+
+# Change owner for storage/cache, storage/logs, storage/pids directories to www-data
+sudo chown www-data:"$USER" $(pwd)/storage/cache
 sudo chown www-data:"$USER" $(pwd)/storage/logs
 sudo chown www-data:"$USER" $(pwd)/storage/pids
+sudo chown www-data:"$USER" $(pwd)/public/assets
 ```
 
 [:composer:]: https://getcomposer.org/
