@@ -54,10 +54,12 @@ You can use these commands on Linux/BSD based OS to set permissions:
 ```bash
 # Note: You'll need to replace www-data by proper web-server user
 
-# Change owner for all files inside storage/cache directories except `.gitignore' to www-data
+# Change owner for all files inside storage/cache directories
+# except `.gitignore' to www-data
 find $(pwd)/storage/cache ! -name .gitignore -exec sudo chown www-data:"$USER" {} \;
 
-# Change owner for storage/cache, storage/logs, storage/pids directories to www-data
+# Change owner for storage/cache, storage/logs, storage/pids and public/assets
+# directories to www-data
 sudo chown www-data:"$USER" $(pwd)/storage/cache
 sudo chown www-data:"$USER" $(pwd)/storage/logs
 sudo chown www-data:"$USER" $(pwd)/storage/pids
