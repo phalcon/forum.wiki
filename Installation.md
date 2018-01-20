@@ -45,6 +45,20 @@ $ /usr/bin/php /var/www/forum/forum seeder:populate
 * Full path to the Forum: `/var/www/forum`
 * CLI runner: `forum`
 
+## Built-in filename-based cache busting
+
+If you're not using the build script to manage your filename version revving,  you might want to consider enabling this, which will route requests for `/css/style.20110203.css` to `/css/style.css`.
+
+To understand why this is important and a better idea than `all.css?v1231`, read: [github.com/h5bp/html5-boilerplate/wiki/cachebusting](https://github.com/h5bp/html5-boilerplate/wiki/cachebusting).
+
+Usual Nginx configuration you may need to:
+ 
+```nginx
+location ~* (.+)\.(?:\d+)\.(js|css|png|jpg|jpeg|gif)$ {
+  try_files $uri $1.$2;
+}
+```
+
 ## Directory permissions
 
 Directories within the `storage` directory as well as `public/assets` directory should be writable by your web server or **Phosphorum may not run**. Most folders should be `chmod 755` and files `chmod 644`.
